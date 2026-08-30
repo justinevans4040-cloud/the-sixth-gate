@@ -1,7 +1,7 @@
 # Chapter One Revision Log
 
 **Date:** 2026-08-01
-**Chapter:** Chapter One (The First Drink)
+**Chapter:** Chapter One (The First Rack)
 **Revision Stage:** First Revision
 
 **Original Creative Problem:**
